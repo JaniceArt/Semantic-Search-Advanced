@@ -1,0 +1,5 @@
+vietnamese-sbert-ngothuthao/
+*.csv
+*.pt
+*.bin
+*.zip
